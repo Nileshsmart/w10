@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Case Studies &amp; Portfolio | Blink Beyond</title>
+  <meta name="description" content="Explore Blink Beyond's portfolio of web development, performance marketing, brand identity, and viral social media campaigns.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/desktop/desktop.css">
+  <link rel="stylesheet" href="css/tablet/tablet.css">
+  <link rel="stylesheet" href="css/mobile/mobile.css">
+  <link rel="stylesheet" href="css/casestudies.css">
+  <script>
+    if ('scrollRestoration' in history) {
+      history.scrollRestoration = 'manual';
+    }
+    (function() {
+      try {
+        var seen = localStorage.getItem('bb_loader_seen') === '1' || /(?:^|; )bb_loader_seen=1/.test(document.cookie);
+        if (seen) {
+          document.documentElement.classList.add('bb-loader-skip');
+          document.documentElement.classList.add('loader-skip');
+        }
+      } catch (e) {}
+      try {
+        if (sessionStorage.getItem('bb_page_transition') === '1') {
+          document.documentElement.classList.add('bb-entering');
+          document.documentElement.style.background = '#3D3DFF';
+          document.documentElement.style.backgroundColor = '#3D3DFF';
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <!-- BB Card cursor bubble -->
+  <div class="bb-cursor-bubble" id="bbCursorBubble">
+    <div class="bb-cursor-bubble-inner" id="bbCursorBubbleInner">
+      <span class="bb-cursor-bubble-text" id="bbCursorBubbleText">VIEW</span>
+      <span class="bb-cursor-bubble-arrow">→</span>
+    </div>
+  </div>
+  <div class="page-transition-overlay"></div>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar" id="cardNav">
+    <div class="card-nav-top">
+      <button class="cn-hamburger" id="cnHamburger" aria-label="Open menu">
+        <span class="cn-line"></span>
+        <span class="cn-line"></span>
+        <span class="cn-label">MENU</span>
+      </button>
+      <a href="index.html" class="nav-logo" aria-label="Blink Beyond — Home"><img src="assets/logo.png" alt="Blink Beyond" class="nav-logo-img" width="130" height="31"></a>
+      <a href="contact.html" class="cn-cta">Get Started</a>
+    </div>
+  </nav>
+
+  <!-- FULLSCREEN MENU OVERLAY -->
+  <div class="fullscreen-menu" id="fsMenu">
+    <div class="fs-menu-header">
+      <span class="fs-menu-tagline">Where Brands Blink &amp; Boom</span>
+      <button class="fs-menu-close" id="fsMenuClose" aria-label="Close menu">
+        <span class="fs-close-icon">✕</span> CLOSE
+      </button>
+    </div>
+    <div class="fs-menu-body">
+      <div class="fs-menu-links">
+        <a href="index.html" class="fs-link" data-text="HOME">
+          <span class="text-roll-wrapper"><span class="text-roll-top"></span><span class="text-roll-bottom"></span></span>
+        </a>
+        <a href="about.html" class="fs-link" data-text="ABOUT">
+          <span class="text-roll-wrapper"><span class="text-roll-top"></span><span class="text-roll-bottom"></span></span>
+        </a>
+        <a href="services.html" class="fs-link" data-text="SERVICES">
+          <span class="text-roll-wrapper"><span class="text-roll-top"></span><span class="text-roll-bottom"></span></span>
+        </a>
+        <a href="casestudies.html" class="fs-link active" data-text="CASE STUDIES">
+          <span class="text-roll-wrapper"><span class="text-roll-top"></span><span class="text-roll-bottom"></span></span>
+        </a>
+        <a href="contact.html" class="fs-link" data-text="CONTACT">
+          <span class="text-roll-wrapper"><span class="text-roll-top"></span><span class="text-roll-bottom"></span></span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════ CASE STUDIES HERO ═══════════════ -->
+  <div class="page-header">
+    <h1>CASE STUDIES</h1>
+    <p class="page-subtitle">Portfolio &amp; Impact</p>
+  </div>
+
+  <!-- MAIN PAGE CONTENT -->
+  <main class="cs-page-wrapper">
+    <div class="cs-container">
+      <!-- MAIN SPLIT LAYOUT -->
+      <div class="cs-main-layout">
+        <!-- LEFT SIDEBAR MENU (EXACTLY 4 SECTIONS) -->
+        <aside class="cs-sidebar">
+          <div class="cs-sidebar-title">NAVIGATION MENU</div>
+          <ul class="cs-nav-list" id="csNavList">
+            <li>
+              <button class="cs-nav-btn active" data-cat="webdev">
+                <span>01 — WEB DEV</span>
+                <span class="cs-nav-icon">→</span>
+              </button>
+            </li>
+            <li>
+              <button class="cs-nav-btn" data-cat="social">
+                <span>02 — SOCIAL MEDIA</span>
+                <span class="cs-nav-icon">→</span>
+              </button>
+            </li>
+            <li>
+              <button class="cs-nav-btn" data-cat="seo-ads">
+                <span>03 — SEO &amp; PERFORMANCE</span>
+                <span class="cs-nav-icon">→</span>
+              </button>
+            </li>
+            <li>
+              <button class="cs-nav-btn" data-cat="branding">
+                <span>04 — CONTENT &amp; BRANDING</span>
+                <span class="cs-nav-icon">→</span>
+              </button>
+            </li>
+          </ul>
+        </aside>
+
+        <!-- RIGHT CONTENT DISPLAY AREA -->
+        <section class="cs-content-area" id="csContentArea">
+          <!-- Dynamically populated by JS -->
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <!-- INSTAGRAM LIGHTBOX MODAL CONTAINER -->
+  <div class="insta-modal-overlay" id="instaModalOverlay">
+    <div class="insta-modal-box">
+      <button class="insta-modal-close" id="instaModalClose">&times;</button>
+      <div class="insta-modal-media" id="instaModalMedia">
+        <!-- Image / Video preview -->
+      </div>
+      <div class="insta-modal-details">
+        <div>
+          <div class="insta-modal-user">
+            <div class="insta-avatar-wrap" style="width: 42px; height: 42px; padding: 2px;">
+              <img src="assets/logo.png" alt="Blink Beyond" class="insta-avatar-img">
+            </div>
+            <div>
+              <div style="font-weight: 800; font-size: 14px; color: #fff;">blinkbeyond.co.in <span class="insta-verified">✓</span></div>
+              <div style="font-size: 11px; color: rgba(255,255,255,0.5);">Palghar, MH • Digital Marketing Agency</div>
+            </div>
+          </div>
+          <div class="insta-modal-audio" id="instaModalAudio">🎵 Blink Beyond Original Audio</div>
+          <p class="insta-modal-caption" id="instaModalCaption"></p>
+        </div>
+        <div class="insta-modal-footer">
+          <div>
+            <div style="font-weight: 800; font-size: 16px; color: #fff;" id="instaModalLikes">❤️ 84.2K Likes</div>
+            <div style="font-size: 11px; color: rgba(255,255,255,0.5);" id="instaModalDate">2 DAYS AGO</div>
+          </div>
+          <a href="https://instagram.com" target="_blank" class="insta-cta-btn">View on Instagram</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-container" style="display: flex; flex-direction: column; align-items: center; text-align: center;">
+      <div class="footer-top" style="display: flex; flex-direction: column; align-items: center;">
+        <a href="index.html" class="footer-logo">
+          <img src="assets/logo.png" alt="Blink Beyond" class="footer-logo-img">
+        </a>
+        <p class="footer-tagline" style="max-width: 100%; margin-bottom: 12px;">Where Brands Blink &amp; Boom</p>
+      </div>
+      <div class="footer-msme" style="margin-top: 10px; margin-bottom: 20px; text-align: left;">
+        <img src="assets/gov-emblem.svg" alt="MSME Registered Enterprise" class="footer-msme-logo" width="48" height="48" style="object-fit: contain;">
+        <div class="footer-msme-info">
+          <span class="footer-msme-label">MSME Registered Enterprise</span>
+          <span class="footer-msme-gstin">GSTIN: 27AABCU1234A1Z5</span>
+        </div>
+      </div>
+      <div class="footer-bottom" style="width: 100%;">
+        <p>© 2026 BLINK BEYOND — ALL RIGHTS RESERVED.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script src="js/vendor/gsap.min.js"></script>
+  <script src="js/vendor/scrolltrigger.min.js"></script>
+  <script src="js/casestudies-data.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const navButtons = document.querySelectorAll('.cs-nav-btn');
+      const contentArea = document.getElementById('csContentArea');
+      const modalOverlay = document.getElementById('instaModalOverlay');
+      const modalClose = document.getElementById('instaModalClose');
+
+      // Determine initial category from URL ?cat= or default to 'webdev'
+      const urlParams = new URLSearchParams(window.location.search);
+      let activeCat = urlParams.get('cat') || 'webdev';
+
+      function setActiveCategory(cat) {
+        activeCat = cat;
+
+        // Update Nav buttons
+        navButtons.forEach(btn => {
+          btn.classList.toggle('active', btn.getAttribute('data-cat') === activeCat);
+        });
+
+        // Render content
+        if (activeCat === 'social') {
+          renderInstagramGrid();
+        } else {
+          renderCaseStudiesGrid(activeCat);
+        }
+      }
+
+      function renderCaseStudiesGrid(category) {
+        const projects = window.CASE_STUDIES_DATA.filter(p => p.category === category);
+        let catTitle = 'Web Development';
+        let catDesc = 'Custom web applications, e-commerce storefronts, and high-performance digital portals.';
+
+        if (category === 'seo-ads') {
+          catTitle = 'SEO & Performance Marketing';
+          catDesc = 'Data-driven paid ads campaigns and organic search engine ranking transformations.';
+        } else if (category === 'branding') {
+          catTitle = 'Content & Branding';
+          catDesc = 'Brand visual identity systems, editorial packaging, and motion design kits.';
+        }
+
+        let html = `
+          <div class="cs-filter-bar">
+            <div>
+              <h2 style="font-family: var(--font-display, 'Barlow Condensed', sans-serif); font-size: 28px; font-weight: 800; text-transform: uppercase; margin-bottom: 4px;">${catTitle}</h2>
+              <p style="font-size: 14px; color: rgba(255,255,255,0.6);">${catDesc}</p>
+            </div>
+            <div class="cs-count-tag">${projects.length} PROJECTS FEATURED</div>
+          </div>
+
+          <div class="cs-cards-grid">
+        `;
+
+        projects.forEach(p => {
+          html += `
+            <a href="casestudy-detail.html?id=${p.id}" class="uiverse-card">
+              <div class="uiverse-card-preview" style="background: ${p.thumbnailGradient};">
+                <span class="uiverse-badge">${p.badgeText}</span>
+                <span class="uiverse-stat-pill">✦ ${p.stats[0]}</span>
+              </div>
+              <div class="uiverse-card-body">
+                <h3 class="uiverse-card-title">${p.title}</h3>
+                <p class="uiverse-card-desc">${p.description}</p>
+                <div class="uiverse-card-footer">
+                  <div class="uiverse-meta">
+                    <span>👁 ${p.viewsCount}</span>
+                    <span>❤️ ${p.likesCount}</span>
+                  </div>
+                  <span class="uiverse-view-btn">READ CASE STUDY →</span>
+                </div>
+              </div>
+            </a>
+          `;
+        });
+
+        html += `</div>`;
+        contentArea.innerHTML = html;
+      }
+
+      function renderInstagramGrid() {
+        const items = window.INSTAGRAM_GRID_DATA;
+
+        let html = `
+          <!-- INSTAGRAM PROFILE BANNER -->
+          <div class="insta-profile-card">
+            <div class="insta-profile-header">
+              <div class="insta-avatar-wrap">
+                <img src="assets/logo.png" alt="Blink Beyond" class="insta-avatar-img">
+              </div>
+              <div class="insta-profile-info">
+                <div class="insta-handle-row">
+                  <span class="insta-handle">blinkbeyond.co.in</span>
+                  <span class="insta-verified">✓</span>
+                  <a href="https://instagram.com" target="_blank" class="insta-cta-btn">Follow on Instagram</a>
+                </div>
+                <div class="insta-stats-row">
+                  <span class="insta-stat-item"><strong>12</strong> posts</span>
+                  <span class="insta-stat-item"><strong>85.4K</strong> followers</span>
+                  <span class="insta-stat-item"><strong>1.2M</strong> reach</span>
+                </div>
+                <div class="insta-bio">
+                  <strong>Blink Beyond Agency</strong> 💥<br>
+                  Where Brands Blink and Boom. Digital Marketing Agency in Palghar.<br>
+                  📩 DMs open for growth strategy &amp; social media management.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- INSTAGRAM 3-COLUMN GRID -->
+          <div class="insta-grid">
+        `;
+
+        items.forEach((item, index) => {
+          html += `
+            <div class="insta-post-card" data-index="${index}">
+              <div style="width:100%; height:100%; background:${item.gradient}; display:flex; align-items:center; justify-content:center; text-align:center; padding:16px;">
+                <div>
+                  <div style="font-family:var(--font-display, 'Barlow Condensed'); font-size:18px; font-weight:800; color:#fff; text-transform:uppercase; margin-bottom:8px;">${item.title}</div>
+                  <div style="font-size:12px; color:rgba(255,255,255,0.7);">❤️ ${item.likes} • 💬 ${item.comments}</div>
+                </div>
+              </div>
+              <span class="insta-type-badge">${item.badge}</span>
+              <div class="insta-post-overlay">
+                <span class="insta-overlay-stat">❤️ ${item.likes}</span>
+                <span class="insta-overlay-stat">💬 ${item.comments}</span>
+              </div>
+            </div>
+          `;
+        });
+
+        html += `</div>`;
+        contentArea.innerHTML = html;
+
+        // Attach Instagram Grid card click event to open Modal
+        document.querySelectorAll('.insta-post-card').forEach(card => {
+          card.addEventListener('click', () => {
+            const idx = parseInt(card.getAttribute('data-index'), 10);
+            openInstaModal(window.INSTAGRAM_GRID_DATA[idx]);
+          });
+        });
+      }
+
+      function openInstaModal(data) {
+        document.getElementById('instaModalMedia').innerHTML = `
+          <div style="width:100%; height:100%; min-height:380px; background:${data.gradient}; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:32px; text-align:center;">
+            <span style="font-family:var(--font-display, 'Barlow Condensed'); font-size:12px; letter-spacing:2px; color:#3D3DFF; margin-bottom:10px;">${data.badge}</span>
+            <h3 style="font-family:var(--font-display, 'Barlow Condensed'); font-size:26px; font-weight:800; color:#fff; text-transform:uppercase; margin-bottom:12px;">${data.title}</h3>
+            <div style="font-size:13px; color:#00ffaa; font-weight:700;">👁 ${data.views} Views</div>
+          </div>
+        `;
+        document.getElementById('instaModalAudio').textContent = `🎵 ${data.audio}`;
+        document.getElementById('instaModalCaption').textContent = data.caption;
+        document.getElementById('instaModalLikes').textContent = `❤️ ${data.likes} Likes`;
+        document.getElementById('instaModalDate').textContent = data.date;
+
+        modalOverlay.classList.add('active');
+      }
+
+      if (modalClose) {
+        modalClose.addEventListener('click', () => {
+          modalOverlay.classList.remove('active');
+        });
+      }
+
+      if (modalOverlay) {
+        modalOverlay.addEventListener('click', (e) => {
+          if (e.target === modalOverlay) {
+            modalOverlay.classList.remove('active');
+          }
+        });
+      }
+
+      // Sidebar Nav Button Click Handlers
+      navButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const cat = btn.getAttribute('data-cat');
+          setActiveCategory(cat);
+
+          // Update URL without full refresh
+          const newUrl = window.location.pathname + '?cat=' + cat;
+          window.history.pushState({ path: newUrl }, '', newUrl);
+        });
+      });
+
+      // Initialize
+      setActiveCategory(activeCat);
+    });
+  </script>
+</body>
+</html>
